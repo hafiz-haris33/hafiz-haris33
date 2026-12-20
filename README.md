@@ -7,7 +7,7 @@ I build machine learning applications and data pipelines in Python. I’m based 
 ## Featured projects
 
 **[CardioGuard](https://github.com/hafiz-haris33/CardioGuard-FYP) · Wearable cardiac monitoring**  
-I co-developed a chest-worn prototype for my final-year project. I integrated sensors and built the mobile dashboard that displays readings over Bluetooth Low Energy. Noisy ECG readings during testing motivated my interest in signal quality.
+I co-developed a chest-worn cardiac monitoring prototype for my final-year project. I integrated ECG, optical pulse and motion sensors with an ESP32, built a React Native dashboard with Bluetooth Low Energy connectivity, and implemented an AI-assisted reporting workflow using LangGraph.
 
 **[Outreach Studio](https://github.com/hafiz-haris33/LangGraph-Cold-Email-Agent) · Agentic AI**  
 I implemented and tested the LangGraph workflow and Streamlit app. My teammate proposed the idea and planned the architecture. In one demo, the agent reviewed four distinct websites, drafted four emails and sent three to a designated test inbox. The agent skipped delivery when it could not find a contact address.
@@ -27,8 +27,10 @@ I implemented and tested the LangGraph workflow and Streamlit app. My teammate p
 - **AI applications** · LangGraph, LangChain, FastAPI, Streamlit
 - **Data and analytics** · SQL, pandas, NumPy, PostgreSQL, SQLite, Plotly
 
-## Education and research
+## Education and academic interests
 
-I earned a BS in Information Technology at Quaid-i-Azam University, Islamabad, with a **3.90/4.00 CGPA** and merit scholarships for **seven semesters**. I also completed the IBM Data Science Professional Certificate and the IBM Data Engineering Foundations Specialization.
+I earned a BS in Information Technology from Quaid-i-Azam University, Islamabad, with a **3.90/4.00 CGPA**, ranking first in my evening section and second overall in the 2022–2026 batch. I received merit-based scholarships for **seven semesters**.
 
-My next research question comes from CardioGuard. How reliably can a model estimate heart rate from noisy, low-cost ECG sensors when tested on people it has never seen during training?
+I also completed the IBM Data Science Professional Certificate and the IBM Data Engineering Foundations Specialization.
+
+My primary academic interest is Data Science, particularly Agentic AI, Generative AI, Machine Learning, and Deep Learning.
